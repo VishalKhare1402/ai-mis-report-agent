@@ -1,0 +1,31 @@
+**Monthly MIS Report - April 2026**
+
+**Summary**
+The month of April 2026 saw a total of 983 tickets received, out of which 927 were resolved, leaving 56 tickets pending. This shows a positive trend in terms of ticket resolution. The overall customer satisfaction (CSAT) score for the month was 91.5%, indicating that a significant majority of customers are satisfied with the support provided.
+
+**Key Metrics**
+
+- **Tickets Received**: 983 (Target: To be set)
+- **Tickets Resolved**: 927 (Resolving capacity: To be set)
+- **Tickets Pending**: 56 (Threshold: To be set)
+- **CSAT**: 91.5% (Target: To be set)
+
+**Issues**
+
+1. **Increased Tickets Pending**: The number of tickets pending (56) is higher than the desired threshold, indicating potential bottlenecks in the support process. Investigation is required to identify the root causes for this increase.
+2. **Potential Bottleneck in Support Process**: Higher tickets pending may impact timely resolution of new tickets, affecting overall support quality.
+
+**Recommendations**
+
+1. **Review Support Process**: Conduct a thorough review of the support process to identify potential areas of improvement and bottlenecks that may be contributing to the higher number of tickets pending.
+2. **Enhance Training and Resource Allocation**: Provide additional training to support agents and allocate more resources as needed to improve ticket resolution capacity and reduce the backlog of pending tickets.
+3. **Monitor and Analyze CSAT Data**: Continuously monitor and analyze CSAT data to identify trends and areas for improvement to enhance customer satisfaction.
+
+**Action Items**
+
+1. **Review Support Process (due by 2026-04-28)**: Conduct a thorough review of the support process to identify potential areas of improvement and bottlenecks.
+2. **Enhance Training (due by 2026-05-05)**: Provide additional training to support agents, focusing on areas such as prioritization and timely resolution of tickets.
+3. **Re-allocate Resources (due by 2026-05-10)**: Re-allocate resources as needed to improve ticket resolution capacity and reduce the backlog of pending tickets.
+
+**Next Steps**
+Track and monitor the progress of the action items and the issues identified in this report. Regular updates and further analysis will be required to ensure these issues are resolved and support quality is maintained or improved.

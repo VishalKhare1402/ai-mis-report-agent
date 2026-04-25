@@ -1,0 +1,24 @@
+**MIS Report**
+**Date:** 25th April, 2026
+
+**Summary:**
+Our customer support team has received 871 new tickets within the reporting period, with 783 successfully resolved, representing a closure rate of 90%. The team has 88 unresolved tickets pending action. Customer satisfaction (CSAT) stands at 88.9%.
+
+**Key Metrics:**
+
+- **Tickets Received:** 871
+- **Tickets Resolved:** 783 (90% closure rate)
+- **Tickets Pending:** 88
+- **CSAT:** 88.9%
+
+**Issues:**
+
+- High Ticket Volume: The team received a significant number of new tickets within the reporting period, indicating an increased workload.
+- Low Ticket Closure: While the closure rate is 90%, there are still 88 unresolved tickets, which may lead to delayed customer satisfaction.
+
+**Recommendations:**
+
+1. **Increase Staffing:** Considering the high ticket volume, we recommend increasing the team's capacity to handle a larger workload.
+2. **Process Review:** To improve efficiency and reduce pending tickets, a thorough review of the current process is necessary. Optimizations can be made to streamline workflows and resolve tickets more effectively.
+3. **Enhanced Training:** Additional training for the team can help improve ticket resolution rates and reduce pending tickets.
+4. **Continuous Monitoring:** Regular monitoring of key metrics will ensure the team stays on track and any issues are addressed promptly.
